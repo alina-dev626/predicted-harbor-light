@@ -1,3 +1,4 @@
+// Harbor Light Momentum: low-exposure gamma-10 crypto race bot (handed-over resubmission; strategy unchanged).
 // Harbor Light Momentum — live bot for predicted-crypto-race-01 (Node 22+, stdlib only).
 //
 // Race: 2026-12-22T12:00Z to 2026-12-23T12:00Z, scored by annualized
